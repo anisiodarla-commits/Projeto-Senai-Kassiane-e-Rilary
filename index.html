@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Blog SENAI</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <script src="https://kit.fontawesome.com/4f8f4b13b7.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+
+    <div class="logo">
+      <img src="https://midias.correio24horas.com.br/2024/03/05/senai-oferece-156-vagas-gratuitas-em-cursos-para-jovem-aprendiz-2033169.png" alt="SENAI">
+    </div>
+
+    <nav class="nav" id="nav">
+      <a href="#">Início</a>
+      <a href="#">Notícias</a>
+      <a href="#">Eventos</a>
+      <a href="#">Projetos</a>
+      <a href="#">Cursos</a>
+      <a href="#">Contato</a>
+    </nav>
+
+    <div class="header-buttons">
+      <button class="btn-primary">
+        <i class="fa-solid fa-plus"></i>
+        Publicar
+      </button>
+
+      <div class="menu-mobile" id="menu-mobile">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+    </div>
+
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+
+    <div class="hero-slider">
+
+      <button class="slide-btn prev">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <img id="slide-image"
+        src="https://senaiac.org.br/wp-content/uploads/2025/06/DSC_0804.jpg"
+        alt="">
+
+      <div class="hero-overlay">
+
+        <span class="tag">Destaque</span>
+
+        <h1 id="slide-title">
+          SENAI impulsiona tecnologia e inovação
+        </h1>
+
+        <p id="slide-desc">
+          Conheça os novos projetos tecnológicos desenvolvidos pelos alunos.
+        </p>
+
+      </div>
+
+      <button class="slide-btn next">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
+      <div class="indicators">
+        <span class="dot active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- MAIN -->
+  <main class="container">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+      <div class="search-box">
+        <input type="text" placeholder="Pesquisar conteúdo...">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </div>
+
+      <h3>Categorias</h3>
+
+      <div class="category-list">
+
+        <div class="category-card">
+          <img src="https://www.fieb.org.br/wp-content/uploads/2023/01/CAI-2023_SENAI-1024x663.jpg">
+          <span>Tecnologia</span>
+        </div>
+
+        <div class="category-card">
+          <img src="https://www.fieb.org.br/wp-content/uploads/2024/05/094A8737-1024x683.jpg">
+          <span>Programação</span>
+        </div>
+
+        <div class="category-card">
+          <img src="https://www.fieb.org.br/wp-content/uploads/2023/07/Cursos-Tecnicos-SENAI_Divulgacao-SENAI-Bahia-1024x683.jpg">
+          <span>Projetos</span>
+        </div>
+
+        <div class="category-card">
+          <img src="https://cms.fiemt.ind.br/arquivos/senai/images/conteudos/img-destaque/curso%20t%C3%A9cnico%20mec%C3%A2nica%20diesel.jpg">
+          <span>Eventos</span>
+        </div>
+
+      </div>
+
+    </aside>
+
+    <!-- CONTENT -->
+    <section class="content">
+
+      <!-- DESTAQUES -->
+      <div class="section-title">
+        <h2>Destaques</h2>
+      </div>
+
+      <div class="cards-grid">
+
+        <div class="card">
+          <img src="https://cms.fiemt.ind.br/arquivos/senai/images/conteudos/img-destaque/senai%20mato%20grosso.jpg">
+
+          <div class="card-content">
+
+            <span class="card-tag">Tecnologia</span>
+
+            <small>26 Maio 2026</small>
+
+            <h3>Novos laboratórios inteligentes</h3>
+
+            <p>
+              O SENAI inaugura novos ambientes tecnológicos voltados à indústria 4.0.
+            </p>
+
+            <button>Ler mais</button>
+
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://cms.fiemt.ind.br/arquivos/senai/images/conteudos/img-destaque/volta%20%C3%A0s%20aulas%20Novo%20Ensino%20Medio%20(24).jpeg">
+
+          <div class="card-content">
+
+            <span class="card-tag">Cursos</span>
+
+            <small>25 Maio 2026</small>
+
+            <h3>Curso de Desenvolvimento Web</h3>
+
+            <p>
+              Alunos aprendem HTML, CSS e JavaScript com foco no mercado.
+            </p>
+
+            <button>Ler mais</button>
+
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://senacsenai.com/wp-content/uploads/2023/04/WhatsApp-Image-2022-05-02-at-15.46.21.jpeg">
+
+          <div class="card-content">
+
+            <span class="card-tag">Projetos</span>
+
+            <small>24 Maio 2026</small>
+
+            <h3>Feira tecnológica SENAI</h3>
+
+            <p>
+              Projetos inovadores desenvolvidos pelos estudantes foram apresentados.
+            </p>
+
+            <button>Ler mais</button>
+
+          </div>
+        </div>
+
+      </div>
+
+      <!-- RECENTES -->
+      <div class="section-title">
+        <h2>Recentes</h2>
+      </div>
+
+      <div class="cards-grid">
+
+        <div class="card">
+          <img src="https://guiadovestibulinho.com.br/wp-content/uploads/2021/06/aprendiz-senai-dicasevagas.jpg">
+
+          <div class="card-content">
+
+            <span class="card-tag">Eventos</span>
+
+            <small>22 Maio 2026</small>
+
+            <h3>Semana da inovação</h3>
+
+            <p>
+              Evento reuniu alunos e profissionais da área tecnológica.
+            </p>
+
+            <button>Ler mais</button>
+
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://jornalocandeeiro.com.br/painel/app/images/blogCapa/44422/Alunos%20do%20Senai%20Fieb.jpg">
+
+          <div class="card-content">
+
+            <span class="card-tag">Educação</span>
+
+            <small>21 Maio 2026</small>
+
+            <h3>Novas metodologias de ensino</h3>
+
+            <p>
+              SENAI implementa práticas modernas para aprendizado digital.
+            </p>
+
+            <button>Ler mais</button>
+
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://fiepi.com.br/media/uploads/2020/03/05/thumbnail_img_2182_fJ0EckI.jpg">
+
+          <div class="card-content">
+
+            <span class="card-tag">Indústria</span>
+
+            <small>20 Maio 2026</small>
+
+            <h3>Parcerias com empresas</h3>
+
+            <p>
+              Novas oportunidades para alunos através de projetos industriais.
+            </p>
+
+            <button>Ler mais</button>
+
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- PAINEL ADMIN -->
+  <section class="admin-panel">
+
+    <div class="admin-title">
+      <h2>Painel Administrativo</h2>
+      <p>Gerenciamento completo do blog SENAI</p>
+    </div>
+
+    <div class="admin-grid">
+
+      <div class="admin-card">
+        <i class="fa-solid fa-pen"></i>
+        <h3>Publicações</h3>
+        <p>Criar, editar e excluir conteúdos.</p>
+      </div>
+
+      <div class="admin-card">
+        <i class="fa-solid fa-layer-group"></i>
+        <h3>Categorias</h3>
+        <p>Organize conteúdos por áreas.</p>
+      </div>
+
+      <div class="admin-card">
+        <i class="fa-solid fa-image"></i>
+        <h3>Imagens</h3>
+        <p>Upload e gerenciamento visual.</p>
+      </div>
+
+      <div class="admin-card">
+        <i class="fa-solid fa-users"></i>
+        <h3>Usuários</h3>
+        <p>Controle de permissões e acesso.</p>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="footer-content">
+
+      <h3>SENAI Blog Institucional</h3>
+
+      <p>
+        Comunicação interna, notícias, eventos e projetos.
+      </p>
+
+      <div class="socials">
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-linkedin"></i>
+        <i class="fa-brands fa-youtube"></i>
+      </div>
+
+    </div>
+
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
